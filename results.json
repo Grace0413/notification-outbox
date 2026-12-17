@@ -1,0 +1,28 @@
+[
+  {
+    "postgres": 160002,
+    "submissions": 1000,
+    "unique_events": 500,
+    "duplicates": 500,
+    "streams": 100,
+    "workers": 4,
+    "superseded": 400,
+    "sent": 100,
+    "receipts": 100,
+    "unexpected_receipts": 0,
+    "missing_receipts": 0
+  },
+  {
+    "postgres": 160002,
+    "submissions": 10000,
+    "unique_events": 5000,
+    "duplicates": 5000,
+    "streams": 1000,
+    "workers": 4,
+    "superseded": 4000,
+    "sent": 1000,
+    "receipts": 1000,
+    "unexpected_receipts": 0,
+    "missing_receipts": 0
+  }
+]
